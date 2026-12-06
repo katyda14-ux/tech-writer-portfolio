@@ -45,4 +45,3 @@
 Открыта к предложениям на позицию **Technical Writer / Специалист по технической документации**.
 
 * **Telegram**: [@katyda14](https://t.me/katyda14)
-* **Email**: katyda@yandex.ru
